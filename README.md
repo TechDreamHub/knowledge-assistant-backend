@@ -1,6 +1,6 @@
 # Knowledge Assistant Backend — Week 1 Starter
 
-A minimal scaffold for the Week 1 Document Management API assignment. It uses SQLite, so Docker and a separate database server are not required.
+This is a minimal scaffold for the Week 1 Document Management API assignment.
 
 ## Requirements
 - Python 3.10 or newer
@@ -39,7 +39,6 @@ pytest
 ## Database
 The default database is a local SQLite file (`knowledge_assistant.db`) created in the project directory as the application uses it. No Docker, PostgreSQL installation, or database server is needed.
 
-The starter intentionally does not implement the document CRUD endpoints. The learner builds them as part of the assignment.
 
 ## Assignment
 See the Week 1 issue for the requirements, acceptance criteria, and submission expectations.
